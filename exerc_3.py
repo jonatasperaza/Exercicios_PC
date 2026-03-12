@@ -1,0 +1,1 @@
+print("O valor convertido é", float(input("Informe o valor em polegadas: ")) * 25.4)

@@ -1,0 +1,1 @@
+print(f" Sua idade em dias: {( idade := int(input("Informe sua idade: "))) * 365}  meses: {(meses := idade * 12)}")

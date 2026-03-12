@@ -1,0 +1,1 @@
+print(float(input("Digite um número: ")) * float(input("Digite o segundo numero: ")))

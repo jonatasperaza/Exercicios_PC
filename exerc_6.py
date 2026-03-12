@@ -1,0 +1,2 @@
+import math
+print(f"A distancia entre os pontos é {math.sqrt((float(input("Cordenadas X do segundo ponto: ")) - float(input("Cordenada X do primeiro ponto: ")))**2 + (float(input("Cordenada Y do segundo ponto: ")) - float(input("Cordenanda Y do primeiro ponto: ")))**2) }")

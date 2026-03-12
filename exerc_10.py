@@ -1,0 +1,1 @@
+print(f"O evento teve {(horas := int(input("Qunatos segundos teve o evento: ")) / 60 / 60)} horas, {(minutos := horas * 60)} Minutos e {(segundos := minutos * 60)}")

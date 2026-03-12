@@ -1,0 +1,1 @@
+print(((float(input("Insira o valor em Fahrenheit: ")) -32) * (5/9)) )

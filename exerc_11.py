@@ -1,0 +1,1 @@
+print(f"Podem ser contruidas {(casas := (1000000000 / (int(input("Qual o valor do salario mínimo: "))*90)))} casas")

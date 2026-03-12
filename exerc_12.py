@@ -1,0 +1,1 @@
+print(f"Salario Bruto: {(bruto := int(input("Informe seu salário bruto: ")))} \n (-) IR (15%) {(ir := bruto * 0.15)} \n (-) INSS (11%) {(inss := bruto * 0.11)} \n (-) Sincicato (3%) {(sindicato := bruto * 0.03)} \n Salário líquido: {(liquido := bruto - ir - inss - sindicato)}")

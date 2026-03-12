@@ -1,0 +1,1 @@
+print(f"A quantidade de litros de gasolina necessarios é de {(litros_necessarioa := int(input("Qual a distancia até a casa de sua irmã?: ")) / int(input("Quanto o carro faz por litro?: ")))} \n Custo da viagem {( litros_necessarioa * int(input("Qual o valor do preço da gasolina?: ")))}")

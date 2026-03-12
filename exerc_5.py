@@ -1,0 +1,1 @@
+print(f"A média ponderada das notas é  {((float(input("Nota 1: ")) * 2) + (float(input("Nota 2: ")) * 3) + (float(input("Nota 3: ")) * 5)) / (2 + 3 + 5) }")

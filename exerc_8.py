@@ -1,0 +1,1 @@
+print(f"Custo do Consumidor: {(consumidor := ( (fabrica := float(input("Qual o custo de fábrica?: "))) + ((28*100)/fabrica) + ((45*100)/fabrica)  ))}")
